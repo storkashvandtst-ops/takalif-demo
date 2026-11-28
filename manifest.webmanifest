@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "سامانه پایش تکالیف قانونی",
+  "short_name": "تکالیف قانونی",
+  "description": "نسخهٔ نمایشی — پایش سررسیدها، چک‌ها و کارهای ارجاعی",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070a14",
+  "theme_color": "#0b1020",
+  "dir": "rtl",
+  "lang": "fa",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "تکالیف قانونی", "url": "./#/legal" },
+    { "name": "چک‌های سررسید", "url": "./#/cheques" },
+    { "name": "گزارش هیئت مدیره", "url": "./#/boardreport" }
+  ]
+}
